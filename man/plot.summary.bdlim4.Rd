@@ -2,7 +2,7 @@
 % Please edit documentation in R/plot.summary.bdlim4.R
 \name{plot.summary.bdlim4}
 \alias{plot.summary.bdlim4}
-\title{Plot for Summary pf BDLIM}
+\title{Plot for Summary of BDLIM}
 \usage{
 \method{plot}{summary.bdlim4}(x, ...)
 }
@@ -15,7 +15,7 @@
 An ggplot2 figure.
 }
 \description{
-Plot for Summary pf BDLIM
+Plot for Summary of BDLIM
 }
 \examples{
 \donttest{
